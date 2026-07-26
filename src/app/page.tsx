@@ -152,7 +152,7 @@ export default function Home() {
         <Contact />
       </main>
       <footer className="footer section-dark">
-        <div className="footer-top"><a href="#top" className="footer-brand">MF<span>.</span></a><p>Designed &amp; developed with intention<br/>in Chennai, India.</p><div><a href={person.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Network /></a><a href={person.github} target="_blank" rel="noreferrer" aria-label="GitHub"><GitFork /></a><a href={`mailto:${person.email}`} aria-label="Email"><Mail /></a></div></div>
+        <div className="footer-top"><div className="footer-brand" aria-hidden="true" /><p>Designed &amp; developed with intention<br/>in Chennai, India.</p><div><a href={person.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Network /></a><a href={person.github} target="_blank" rel="noreferrer" aria-label="GitHub"><GitFork /></a><a href={`mailto:${person.email}`} aria-label="Email"><Mail /></a></div></div>
         <div className="footer-bottom"><span>© 2026 Mohamed Fadhil M</span><span>Built with Next.js / Three.js</span><a href="#top">Back to top ↑</a></div>
       </footer>
     </>

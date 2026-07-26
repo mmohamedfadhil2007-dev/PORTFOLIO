@@ -11,7 +11,7 @@ export function Navbar() {
 
   return (
     <header className={`site-header ${open ? "menu-open" : ""}`}>
-      <a className="brand-mark" href="#top" aria-label="Mohamed Fadhil M — back to top"><span>MF</span><i /></a>
+      <div className="brand-mark" aria-hidden="true" />
       <nav className="desktop-nav" aria-label="Primary navigation">
         {navItems.map((item) => <a key={item.href} href={item.href}>{item.label}</a>)}
       </nav>
